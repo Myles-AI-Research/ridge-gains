@@ -2,7 +2,7 @@
 
 [Manuscript](output/pdf/ridge-gains.pdf) · [Editable LaTeX source](paper.tex) · [Verification log](verification/run-log.txt) · [Archived checkpoints](benchmark/paths.csv) · [Licenses and credits](LICENSING.md)
 
-Preprint v1.3.1, typeset on 23 December 2026 from the [22 December edition](https://github.com/Myles-Li/ridge-gains/tree/v1.3.0). The [v1.1.0 snapshot](https://github.com/Myles-Li/ridge-gains/tree/v1.1.0) predates the matched CPU and GPU comparison. The [18 December snapshot](https://github.com/Myles-Li/ridge-gains/tree/860eeb25a2352b3a024f332ab56c9f3bdfacab82) covers Appendix A. The [20 December snapshot](https://github.com/Myles-Li/ridge-gains/tree/0ece4fafa2d08696537584fadf1641ccaade6dd0) adds Appendix B. Lean package 1.3.0 includes the recovery results in Appendix C. The [Lean project](lean/README.md) has a separate replay command and a [recorded kernel audit](lean/check.txt). All paths below are relative to this directory.
+Preprint v1.3.1, typeset on 23 December 2026 from the [22 December edition](https://github.com/Myles-AI-Research/ridge-gains/tree/v1.3.0). The [v1.1.0 snapshot](https://github.com/Myles-AI-Research/ridge-gains/tree/v1.1.0) predates the matched CPU and GPU comparison. The [18 December snapshot](https://github.com/Myles-AI-Research/ridge-gains/tree/860eeb25a2352b3a024f332ab56c9f3bdfacab82) covers Appendix A. The [20 December snapshot](https://github.com/Myles-AI-Research/ridge-gains/tree/0ece4fafa2d08696537584fadf1641ccaade6dd0) adds Appendix B. Lean package 1.3.0 includes the recovery results in Appendix C. The [Lean project](lean/README.md) has a separate replay command and a [recorded kernel audit](lean/check.txt). All paths below are relative to this directory.
 
 ## Reproduce the checks
 
@@ -24,7 +24,7 @@ The Python checks exercise examples and verify calculations. They do not impleme
 
 ## Build and inspect the PDF
 
-The current source is [paper.tex](paper.tex), including the bibliography. It uses the preprint option of the [official JMLR style](https://github.com/JmlrOrg/jmlr-style-file/blob/f413f638b407af76074813f8f88a82a7a5a81e9d/jmlr2e.sty). This is an independent research draft with no implied journal affiliation. The [previous Typst source](ridge-gains.typ) is retained for comparison. Use the [v1.3.0 build instructions](https://github.com/Myles-Li/ridge-gains/blob/v1.3.0/REPRODUCING.md#build-and-inspect-the-pdf) in that checkout for the previous PDF.
+The current source is [paper.tex](paper.tex), including the bibliography. It uses the preprint option of the [official JMLR style](https://github.com/JmlrOrg/jmlr-style-file/blob/f413f638b407af76074813f8f88a82a7a5a81e9d/jmlr2e.sty). This is an independent research draft with no implied journal affiliation. The [previous Typst source](ridge-gains.typ) is retained for comparison. Use the [v1.3.0 build instructions](https://github.com/Myles-AI-Research/ridge-gains/blob/v1.3.0/REPRODUCING.md#build-and-inspect-the-pdf) in that checkout for the previous PDF.
 
 Install [Tectonic](https://tectonic-typesetting.github.io/) on PATH (tested with 0.17.0). Use Python 3.11 or newer and the [pinned inspection dependencies](requirements-build.txt). From the repository root run
 
