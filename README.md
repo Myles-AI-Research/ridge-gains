@@ -6,7 +6,7 @@ Suppose you can add one neuron to a model and then adjust all its output weights
 
 This project separates what can be inferred when a neuron's weights are hidden from what can be computed when they are known. It gives a worst-case bound for the first problem, a screening rule for the second and a way to check a proposed winner with exact arithmetic.
 
-**Preprint v1.3.1.** The [26-page paper](output/pdf/ridge-gains.pdf) retains the proofs, measurements and three appendices from [v1.3.0](https://github.com/Myles-Li/ridge-gains/releases/tag/v1.3.0). The new edition uses the JMLR preprint layout. The offline checks now compare the experimental records directly with the LaTeX tables. The [Lean package](lean/README.md) remains at 1.3.0.
+**Preprint v1.3.1.** The [26-page paper](output/pdf/ridge-gains.pdf) retains the proofs, measurements and three appendices from [v1.3.0](https://github.com/Myles-AI-Research/ridge-gains/releases/tag/v1.3.0). The new edition uses the JMLR preprint layout. The offline checks now compare the experimental records directly with the LaTeX tables. The [Lean package](lean/README.md) remains at 1.3.0.
 
 ## Can we keep the work done before a failed test?
 
@@ -41,7 +41,7 @@ Each number is the median of 16 paired ratios of prefix time to full time. Value
 
 ## Verified decisions
 
-[Run the numerical checker](certificates/README.md) · [Soundness proof](lean/Ridge/BoxCheck.lean) · [Stability example](lean/Ridge/Close.lean) · [v1.0.0](https://github.com/Myles-Li/ridge-gains/tree/v1.0.0)
+[Run the numerical checker](certificates/README.md) · [Soundness proof](lean/Ridge/BoxCheck.lean) · [Stability example](lean/Ridge/Close.lean) · [v1.0.0](https://github.com/Myles-AI-Research/ridge-gains/tree/v1.0.0)
 
 A tiny difference in scores need not make a decision sensitive to labels. With a penalized constant, labels $(2,1)$ and penalty one, the columns $(1,0)$ and $(1,2^{-55})$ have gains that round to the same binary64 value. The second column wins even if **each label changes by up to $1/4-10^{-16}$**. At the shift $(1/4,-1/4)$ the first column strictly wins. Lean checks both comparisons directly against all refits.
 
