@@ -1,5 +1,7 @@
 # Exact Screening and Approximation Limits for Ridge Gains from Partial ReLU Activations
 
+[简体中文](README.zh.md)
+
 [Research manuscript (PDF)](output/pdf/ridge-gains.pdf) · [Lean proofs](lean/README.md) · [LaTeX source](paper.tex) · [Build the PDF](REPRODUCING.md#build-and-inspect-the-pdf) · [Reproduction instructions](REPRODUCING.md) · [Benchmark protocol](benchmark/PROTOCOL.md)
 
 Suppose you can add one neuron to a model and then adjust all its output weights. A neuron that looks best with the old weights fixed can lose after that adjustment. Can you rule out poor choices early and still pick the same winner as a full search?
